@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact NeonSun</title>
+  <meta name="description" content="Contact NeonSun about the NeonSun Accent and NeonSun MeierCrossFeed audio plugins.">
+  <!-- REPLACE: canonical URL once the production domain is known -->
+  <!-- <link rel="canonical" href="https://example.com/contact.html"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact NeonSun">
+  <meta property="og:description" content="Contact NeonSun about the NeonSun Accent and NeonSun MeierCrossFeed audio plugins.">
+  <!-- REPLACE: og:url once the production domain is known -->
+  <link rel="icon" href="assets/img/neonsun-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NeonSun Audio — home">
+        <img src="assets/img/neonsun-logo.svg" alt="" width="37" height="37">
+        <span class="brand-name"><span class="brand-neon">NEON</span><span class="brand-sun">SUN</span><sub class="brand-sub">Audio</sub></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="accent.html">NeonSun Accent</a></li>
+          <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header">
+          <h1 id="contact-heading">Contact NeonSun</h1>
+        </header>
+        <div class="page-intro">
+          <p>Questions or feedback about NeonSun Accent or NeonSun MeierCrossFeed? Get in touch with the form below.</p>
+          <!-- REPLACE: contact email — no address exists in the source material yet -->
+          <p><strong>Email:</strong> <span class="placeholder-inline">Details coming soon</span></p>
+          <p>Prefer email? The direct address will be published here once available.</p>
+        </div>
+
+        <h2 class="form-heading" id="contact-form-heading">Send a message</h2>
+        <!--
+          Netlify Forms: email forwarding to the personal address is configured in the
+          Netlify dashboard under Forms → Form notifications → Email notification.
+          This form submits with standard HTML and requires no JavaScript.
+        -->
+        <form class="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              aria-labelledby="contact-form-heading">
+          <input type="hidden" name="form-name" value="contact">
+
+          <p class="form-honeypot" aria-hidden="true">
+            <label for="bot-field">Leave this field empty if you are human</label>
+            <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+          </p>
+
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" autocomplete="off" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="8" required></textarea>
+          </div>
+
+          <p class="form-help">All fields are required. Your message is sent through Netlify Forms.</p>
+
+          <div>
+            <button class="button button-primary" type="submit">Send message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <p class="footer-heading">Products</p>
+          <ul>
+            <li><a href="accent.html">NeonSun Accent</a></li>
+            <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Site</p>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p class="footer-meta">© 2026 NeonSun. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

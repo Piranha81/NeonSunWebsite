@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NeonSun MeierCrossFeed — Stereo crossfeed for headphones</title>
+  <meta name="description" content="NeonSun MeierCrossFeed is a free VST3 stereo crossfeed plugin for headphone mixing and mastering, based on Meier's natural crossfeed.">
+  <!-- REPLACE: canonical URL once the production domain is known -->
+  <!-- <link rel="canonical" href="https://example.com/meiercrossfeed.html"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NeonSun MeierCrossFeed — Stereo crossfeed for headphones">
+  <meta property="og:description" content="Free VST3 stereo crossfeed for headphone mixing and mastering, based on Meier's natural crossfeed. No comb filtering on mono, no adaptation period.">
+  <!-- REPLACE: og:url once the production domain is known -->
+  <link rel="icon" href="assets/img/neonsun-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NeonSun Audio — home">
+        <img src="assets/img/neonsun-logo.svg" alt="" width="37" height="37">
+        <span class="brand-name"><span class="brand-neon">NEON</span><span class="brand-sun">SUN</span><sub class="brand-sub">Audio</sub></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="accent.html">NeonSun Accent</a></li>
+          <li><a href="meiercrossfeed.html" aria-current="page">NeonSun MeierCrossFeed</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Product hero banner -->
+    <section class="product-hero" aria-labelledby="product-heading">
+      <div class="product-hero-bg" aria-hidden="true">
+        <img src="assets/img/Meier_main.png"
+             alt=""
+             width="276"
+             height="337">
+      </div>
+      <div class="container product-hero-inner">
+        <h1 id="product-heading">NeonSun MeierCrossFeed</h1>
+        <p class="positioning">Natural stereo crossfeed for headphones</p>
+        <div class="cta-row">
+          <!-- REPLACE: final Gumroad or Ko-fi download URL -->
+          <a class="button button-primary"
+             href="https://example.com/neonsun-meiercrossfeed-download"
+             target="_blank"
+             rel="noopener noreferrer">
+            Download NeonSun MeierCrossFeed free
+          </a>
+        </div>
+      </div>
+      <div class="container product-hero-visual">
+        <img class="product-hero-image"
+             src="assets/img/Meier_main.png"
+             alt="NeonSun MeierCrossFeed main interface with a large Depth knob reading 100%, an Advanced button, and an Active button"
+             width="276"
+             height="337">
+      </div>
+    </section>
+
+    <!-- 2. What it does -->
+    <section class="section" aria-labelledby="what-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="what-heading">What it does</h2>
+        </header>
+        <p class="page-intro">NeonSun MeierCrossFeed applies Jan Meier’s extended natural crossfeed to your headphone mix. Off-center content gains the gentle acoustic crosstalk of speakers in a room, while centered mono passes through unaltered—no room simulation, no reverb, no comb filtering, and no adaptation period.</p>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section class="section section-alt" aria-labelledby="how-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="how-heading">How it works</h2>
+        </header>
+        <p class="page-intro">A conventional crossfeed mixes a delayed, attenuated copy of each channel into the other. For centered mono content, that delayed copy interferes with the original signal and creates comb filtering. Meier’s natural crossfeed generates crossfeed only for off-center content: mono passes through unaltered, and the more off-center a source, the stronger its crossfeed and the longer its delay.</p>
+        <p class="page-intro">The extended filter reaches natural delay times up to about 3 kHz. The crossfeed signal sits around −6 dB at about 2.9 kHz, with the effective delay decreasing from about 300 to 250 µs.</p>
+
+        <h3>Advanced controls</h3>
+        <figure class="product-visual">
+          <img src="assets/img/Meier_advanced.png"
+               alt="NeonSun MeierCrossFeed Advanced panel with Bass Comp at 0.0 dB, Trim at −6.0 dB, Mid Freq at 700 Hz, High Freq at 2900 Hz, and an Active button"
+               width="277"
+               height="338"
+               loading="lazy">
+          <figcaption>Advanced panel: Bass Comp 0.0 dB, Trim −6.0 dB, Mid Freq 700 Hz, and High Freq 2900 Hz.</figcaption>
+        </figure>
+        <p class="page-intro">Depth sets the amount of crossfeed in the main panel. The Advanced panel exposes Bass Comp, Trim (crossfeed gain), Mid Freq, and High Freq.</p>
+      </div>
+    </section>
+
+    <!-- 4. Key features -->
+    <section class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="features-heading">Key features</h2>
+        </header>
+        <ul class="feature-list">
+          <li>Natural, transparent crossfeed based on Meier Audio’s extended filter—speaker-like cues on headphones without artificial reverb.</li>
+          <li>No comb filtering or phase artifacts on centered content: mono stays flat, only off-center sources are crossfed.</li>
+          <li>No adaptation period—the effect is subtle by design.</li>
+          <li>Adjustable Depth, Crossfeed Gain, Mid Frequency, High Frequency, and Bass Compensation.</li>
+          <li>Bypass for quick A/B comparison against the unprocessed signal.</li>
+          <li>VST3 format for modern DAWs.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Specs -->
+    <section class="section section-alt" aria-labelledby="specs-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="specs-heading">Specifications</h2>
+        </header>
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th scope="row">Format</th>
+              <td>VST3 (64-bit only)</td>
+            </tr>
+            <tr>
+              <th scope="row">Operating system</th>
+              <td>Windows 64-bit</td>
+            </tr>
+            <tr>
+              <th scope="row">Price</th>
+              <td>Free</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="page-intro">
+          Independent implementation of the concept described by
+          <a href="https://www.meier-audio.de/crossfeed.html" target="_blank" rel="noopener noreferrer">Meier Audio</a>.
+          Not affiliated with or endorsed by Meier-Audio.
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. Download -->
+    <section class="section section-alt" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="cta-band">
+          <h2 id="download-heading">Download NeonSun MeierCrossFeed free</h2>
+          <p>Get the full plugin at no cost. The download opens in a new tab.</p>
+          <div class="cta-row">
+            <!-- REPLACE: final Gumroad or Ko-fi download URL -->
+            <a class="button button-primary"
+               href="https://example.com/neonsun-meiercrossfeed-download"
+               target="_blank"
+               rel="noopener noreferrer">
+              Download NeonSun MeierCrossFeed free
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <p class="footer-heading">Products</p>
+          <ul>
+            <li><a href="accent.html">NeonSun Accent</a></li>
+            <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Site</p>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p class="footer-meta">© 2026 NeonSun. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

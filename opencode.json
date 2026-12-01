@@ -1,0 +1,12 @@
+{
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": ["npx", "-y", "@playwright/mcp@latest", "--headless"],
+        "enabled": true
+      }
+    }
+  }
+}

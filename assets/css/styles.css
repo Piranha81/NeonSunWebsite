@@ -1,0 +1,964 @@
+/* ==========================================================================
+   NeonSun — design system
+   Vanilla CSS. Tokens first, then base, components, layout, utilities.
+   Breakpoints: 48rem (tablet), 64rem (desktop). Min supported width: 320px.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Design tokens
+   -------------------------------------------------------------------------- */
+:root {
+  /* Color */
+  --color-bg: #0b0d11;
+  --color-surface: #12151b;
+  --color-surface-raised: #171b23;
+  --color-border: #262c37;
+  --color-border-strong: #39414f;
+  --color-text: #e9ecf1;
+  --color-text-secondary: #aab3c0;
+  --color-accent: #ffb020;
+  --color-accent-hover: #ffc24d;
+  --color-accent-contrast: #0b0d11;
+  --color-success: #3dd68c;
+  --color-warning: #ffb020;
+  --color-error: #ff6b6b;
+
+  /* Type */
+  --font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-display: clamp(2.25rem, 5vw, 3.5rem);
+  --text-h1: clamp(1.75rem, 3.5vw, 2.5rem);
+  --text-h2: clamp(1.375rem, 2.5vw, 1.75rem);
+  --text-h3: 1.125rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-label: 0.75rem;
+  --leading-tight: 1.2;
+  --leading-body: 1.6;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Radius, border, shadow, focus */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+  --border-default: 1px solid var(--color-border);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --focus-ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
+
+  /* Layout */
+  --container-max: 72rem;
+  --container-pad: var(--space-4);
+  --section-pad-y: var(--space-7);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --container-pad: var(--space-5);
+    --section-pad-y: var(--space-8);
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --section-pad-y: var(--space-9);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Base
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: var(--leading-tight);
+  margin: 0 0 var(--space-4);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: var(--text-h1);
+}
+
+h2 {
+  font-size: var(--text-h2);
+}
+
+h3 {
+  font-size: var(--text-h3);
+}
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}
+
+ul,
+ol {
+  margin: 0 0 var(--space-4);
+  padding-left: var(--space-5);
+}
+
+hr {
+  border: none;
+  border-top: var(--border-default);
+  margin: var(--space-6) 0;
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--color-surface-raised);
+  border: var(--border-default);
+  border-radius: var(--radius-sm);
+  padding: 0.1em 0.35em;
+}
+
+/* --------------------------------------------------------------------------
+   3. Layout primitives
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+
+.section {
+  padding-block: var(--section-pad-y);
+}
+
+.section-alt {
+  background-color: var(--color-surface);
+  border-block: var(--border-default);
+}
+
+.section-header {
+  max-width: 40rem;
+  margin-bottom: var(--space-6);
+}
+
+.section-header p {
+  color: var(--color-text-secondary);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.stack-2 > * + * {
+  margin-top: var(--space-2);
+}
+
+/* --------------------------------------------------------------------------
+   4. Skip link
+   -------------------------------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--space-4);
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+.skip-link:focus {
+  top: 0;
+  color: var(--color-accent-contrast);
+}
+
+/* --------------------------------------------------------------------------
+   5. Header and navigation
+   -------------------------------------------------------------------------- */
+.site-header {
+  background-color: var(--color-surface);
+  border-bottom: var(--border-default);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  padding-block: var(--space-3);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.brand:hover {
+  color: var(--color-text);
+}
+
+.brand img {
+  width: 37px;
+  height: 37px;
+  display: block;
+}
+
+.brand-name {
+  font-size: 2.5rem;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.brand-neon {
+  font-weight: 700;
+}
+
+.brand-sun {
+  font-weight: 500;
+}
+
+.brand-sub {
+  font-size: 0.36em;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.03em;
+  vertical-align: baseline;
+  position: relative;
+  bottom: -0.2em;
+  margin-left: 0.5em;
+}
+
+@media (max-width: 30rem) {
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .brand-name {
+    font-size: 2rem;
+  }
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  display: inline-block;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-size: var(--text-small);
+  font-weight: 600;
+  padding: var(--space-1) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--color-text);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+@media (min-width: 64rem) {
+  .site-nav a {
+    font-size: var(--text-body);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Buttons
+   -------------------------------------------------------------------------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.75rem 1.5rem;
+  font-family: inherit;
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.button-primary {
+  background-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+  border-color: var(--color-accent);
+}
+
+.button-primary:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  color: var(--color-accent-contrast);
+}
+
+.button-secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+}
+
+.button-secondary:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.button-ghost {
+  background-color: transparent;
+  color: var(--color-accent);
+  border-color: transparent;
+  padding-inline: var(--space-3);
+}
+
+.button-ghost:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
+
+.button-external::after {
+  content: "↗";
+  font-size: 0.85em;
+  margin-left: 0.15em;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+/* --------------------------------------------------------------------------
+   7. Cards, badges, feature lists, CTA band
+   -------------------------------------------------------------------------- */
+.card {
+  background-color: var(--color-surface-raised);
+  border: var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-md);
+}
+
+.section-alt .card {
+  background-color: var(--color-bg);
+}
+
+.card h3 {
+  margin-bottom: var(--space-2);
+}
+
+.card-benefit {
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: var(--text-small);
+  margin-bottom: var(--space-3);
+  text-transform: none;
+}
+
+.card p {
+  color: var(--color-text-secondary);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.product-card:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.product-card:focus-visible {
+  outline: none;
+  border-color: var(--color-accent);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--focus-ring), 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.product-card .card-description {
+  flex-grow: 1;
+}
+
+.product-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  margin: calc(var(--space-5) * -1) calc(var(--space-5) * -1) var(--space-5);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 64% 82% at 50% 46%, #1b2430 0%, #10151d 54%, #0a0d12 100%);
+  border-bottom: var(--border-default);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.product-preview img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover .product-preview img {
+  transform: scale(1.03);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.7em;
+  font-size: var(--text-label);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent-contrast);
+  background-color: var(--color-accent);
+  border-radius: var(--radius-full);
+}
+
+.feature-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feature-list li {
+  position: relative;
+  padding-left: var(--space-5);
+  margin-bottom: var(--space-3);
+  color: var(--color-text-secondary);
+}
+
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent);
+}
+
+.cta-band {
+  background-color: var(--color-surface-raised);
+  border: var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  text-align: center;
+}
+
+.cta-band p {
+  color: var(--color-text-secondary);
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.cta-band .cta-row {
+  justify-content: center;
+}
+
+/* --------------------------------------------------------------------------
+   8. Hero
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: var(--space-8) var(--space-9);
+  background-color: var(--color-bg);
+  border-bottom: var(--border-default);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: -24px;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+  object-position: 50% 42%;
+  filter: blur(3px) brightness(0.72) saturate(1.06);
+  transform: scale(1.06);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(9, 11, 15, 0.92) 0%, rgba(9, 11, 15, 0.72) 44%, rgba(9, 11, 15, 0.42) 100%),
+    linear-gradient(180deg, rgba(9, 11, 15, 0.55) 0%, rgba(9, 11, 15, 0.45) 50%, rgba(9, 11, 15, 0.92) 100%);
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-inner {
+  max-width: 44rem;
+}
+
+.hero h1 {
+  font-size: var(--text-display);
+  margin-bottom: var(--space-4);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.65);
+}
+
+.hero .lead {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  max-width: 38rem;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7);
+}
+
+/* --------------------------------------------------------------------------
+   9. Product page blocks
+   -------------------------------------------------------------------------- */
+.product-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: var(--space-8) var(--space-9);
+  background-color: var(--color-bg);
+  border-bottom: var(--border-default);
+}
+
+.product-hero-bg {
+  position: absolute;
+  inset: -24px;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.product-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(30px) brightness(0.38) saturate(1.05);
+  transform: scale(1.08);
+  opacity: 0.85;
+}
+
+.product-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 13, 17, 0.9) 0%,
+    rgba(11, 13, 17, 0.62) 52%,
+    rgba(11, 13, 17, 0.94) 100%
+  );
+}
+
+.product-hero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.product-hero-inner {
+  max-width: 56rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.product-hero h1 {
+  font-size: var(--text-h1);
+  margin-bottom: var(--space-3);
+}
+
+.product-hero .positioning {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.product-hero .cta-row {
+  justify-content: center;
+  margin-top: var(--space-5);
+}
+
+.product-hero-visual {
+  margin-top: var(--space-7);
+}
+
+.product-hero-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 520px;
+  height: auto;
+  margin-inline: auto;
+  background-color: var(--color-surface);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-5);
+  font-size: var(--text-small);
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: var(--space-3);
+  border-bottom: var(--border-default);
+  vertical-align: top;
+}
+
+.spec-table th {
+  color: var(--color-text);
+  font-weight: 600;
+  padding-right: var(--space-5);
+}
+
+@media (min-width: 30rem) {
+  .spec-table th {
+    white-space: nowrap;
+  }
+}
+
+.spec-table td {
+  color: var(--color-text-secondary);
+}
+
+.placeholder-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 220px;
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 2px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.placeholder-block .placeholder-label {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.placeholder-block .placeholder-note {
+  font-size: var(--text-small);
+}
+
+.product-visual {
+  margin: 0;
+}
+
+.product-visual img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+  border: var(--border-default);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+}
+
+.product-visual figcaption {
+  font-size: var(--text-small);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-top: var(--space-3);
+}
+
+.product-visual + h3,
+.product-visual + p {
+  margin-top: var(--space-5);
+}
+
+/* --------------------------------------------------------------------------
+   10. Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  margin-top: auto;
+  background-color: var(--color-surface);
+  border-top: var(--border-default);
+  padding-block: var(--space-6);
+  font-size: var(--text-small);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+}
+
+.footer-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-nav a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.footer-heading {
+  font-size: var(--text-label);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.footer-meta {
+  color: var(--color-text-secondary);
+  border-top: var(--border-default);
+  padding-top: var(--space-4);
+}
+
+@media (min-width: 48rem) {
+  .footer-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .footer-meta {
+    border-top: none;
+    padding-top: 0;
+    text-align: right;
+    align-self: flex-end;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   11. Page-level helpers
+   -------------------------------------------------------------------------- */
+main {
+  min-height: 60vh;
+}
+
+.page-intro {
+  max-width: 42rem;
+  color: var(--color-text-secondary);
+}
+
+.form-heading {
+  margin-top: var(--space-7);
+}
+
+.contact-form {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 42rem;
+  margin-top: var(--space-5);
+}
+
+.form-field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.form-field label {
+  color: var(--color-text);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.75rem 0.875rem;
+  font: inherit;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: var(--focus-ring);
+}
+
+.form-field textarea {
+  min-height: 10rem;
+  resize: vertical;
+}
+
+.form-help {
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+}
+
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.placeholder-inline {
+  color: var(--color-warning);
+  font-weight: 600;
+}
+
+.not-found {
+  text-align: center;
+  padding-block: var(--space-9);
+}
+
+.not-found .cta-row {
+  justify-content: center;
+}
+
+/* --------------------------------------------------------------------------
+   12. Motion and print
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link {
+    display: none;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+}
