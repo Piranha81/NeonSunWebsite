@@ -6,202 +6,113 @@
   <title>NeonSun Accent — Multiband transient shaper</title>
   <meta name="description" content="NeonSun Accent is a free multiband transient shaper with direct Attack and Sustain control, per-band shaping, Mix, Output, and an input spectrum.">
   <!-- REPLACE: canonical URL once the production domain is known -->
-  <!-- <link rel="canonical" href="https://example.com/accent.html"> -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="NeonSun Accent — Multiband transient shaper">
   <meta property="og:description" content="Free multiband transient shaper with direct Attack and Sustain control, per-band shaping, Mix, Output, and an input spectrum display.">
   <!-- REPLACE: og:url once the production domain is known -->
-  <link rel="icon" href="assets/img/neonsun-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="/assets/img/neonsun-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="NeonSun Audio — home">
-        <img src="assets/img/neonsun-logo.svg" alt="" width="37" height="37">
-        <span class="brand-name"><span class="brand-neon">NEON</span><span class="brand-sun">SUN</span><sub class="brand-sub">Audio</sub></span>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/index.html" aria-label="NeonSun home">
+        <img src="/assets/img/neonsun-logo.svg" width="39" height="39" alt="">
+        <span><b>NEON</b>SUN</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="accent.html" aria-current="page">NeonSun Accent</a></li>
-          <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <nav aria-label="Primary">
+        <a href="/index.html">Home</a>
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html" aria-current="page">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <!-- 1. Product hero banner -->
-    <section class="product-hero" aria-labelledby="product-heading">
-      <div class="product-hero-bg" aria-hidden="true">
-        <img src="assets/img/Accent_main.png"
-             alt=""
-             width="997"
-             height="615">
-      </div>
-      <div class="container product-hero-inner">
-        <h1 id="product-heading">NeonSun Accent</h1>
-        <p class="positioning">A multiband transient shaper with advanced algorithm</p>
-        <div class="cta-row">
-          <!-- REPLACE: final Gumroad or Ko-fi download URL -->
-          <a class="button button-primary"
-             href="https://example.com/neonsun-accent-download"
-             target="_blank"
-             rel="noopener noreferrer">
-            Download NeonSun Accent free
-          </a>
+    <div class="wrap">
+      <section class="split intro">
+        <div>
+          <span class="label">Multiband transient shaper</span>
+          <h1 id="product-heading">NeonSun Accent</h1>
+          <p>On a drum bus, a sharper kick can come with harsher cymbals. Split the signal into up to four bands and shape just the part of the kit that needs it.</p>
+          <a class="button" href="#download-heading">Download free</a>
         </div>
-      </div>
-      <div class="container product-hero-visual">
-        <img class="product-hero-image"
-             src="assets/img/Accent_main.png"
-             alt="NeonSun Accent interface showing the input spectrum, colored per-band shaping curves with level readouts, and footer Mix, Output, and global bypass controls"
-             width="997"
-             height="615">
-      </div>
-    </section>
-
-    <!-- 2. What it does -->
-    <section class="section" aria-labelledby="what-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="what-heading">What it does</h2>
-        </header>
-        <p class="page-intro">Transient shaping adjusts how strongly a sound starts and how long its body lasts after that hit. Accent does this with two direct controls—Attack and Sustain—and can split the signal into up to four frequency bands so each band gets its own amount of shaping. Use it on individual tracks, group buses, or the master bus.</p>
-      </div>
-    </section>
-
-    <!-- 3. How it works -->
-    <section class="section section-alt" aria-labelledby="how-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="how-heading">How it works</h2>
-        </header>
-        <h3>Attack and Sustain</h3>
-        <p class="page-intro">Attack shapes the start of a sound—the pick, stick, or initial hit. Sustain shapes the body, decay, and ring that follow. Both are displayed as percentages, but the scales differ: Attack at +100% equals +15 dB, while Sustain at +100% equals +24 dB.</p>
-
-        <figure class="product-visual">
-          <img src="assets/img/Accent_band_controls.png"
-               alt="A single NeonSun Accent band strip with a teal frequency curve and power, mute/solo, and Aggressive buttons"
-               width="444"
-               height="99"
-               loading="lazy">
-          <figcaption>Per-band controls: power, mute/solo, and Aggressive (bolt) beside one band’s frequency curve.</figcaption>
+        <figure>
+          <img src="/assets/img/Accent_main.png" width="997" height="615" alt="Accent with four colored frequency bands and separate attack and sustain curves">
+          <figcaption>Move a crossover while the drums play. Solo the low band to hear how much of the kick falls below that boundary.</figcaption>
         </figure>
-
-        <h3>Per-band controls</h3>
-        <p class="page-intro">Each band carries independent Attack and Sustain values, a power button for per-band bypass, a mute/solo button, and an Aggressive button that switches the band to a punchier processing character.</p>
-
-        <h3>Mix, Output, and crossovers</h3>
-        <p class="page-intro">Mix blends the processed signal with the original. Output adjusts the final level from −24 dB to +12 dB. On the spectrum, the circled + inserts a crossover, dragging a node moves it, and double-clicking removes it; up to four bands process audio at once.</p>
-      </div>
-    </section>
-
-    <!-- 4. Key features -->
-    <section class="section" aria-labelledby="features-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="features-heading">Key features</h2>
-        </header>
-        <ul class="feature-list">
-          <li>Direct Attack and Sustain boxes with percentage display and typed value entry.</li>
-          <li>Up to four bands, each with its own Attack, Sustain, Bypass, Solo/Mute, and Aggressive controls.</li>
-          <li>Mix knob for parallel transient shaping and Output for level matching (−24 dB to +12 dB).</li>
-          <li>Gain-reduction readout inside each Attack and Sustain box while processing.</li>
-          <li>Input-only spectrum display with crossover placement and a configurable analyzer settings panel.</li>
-          <li>Global bypass for quick A/B comparison against the unprocessed signal.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 5. Spectrum settings -->
-    <section class="section section-alt" aria-labelledby="settings-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="settings-heading">Spectrum settings</h2>
-        </header>
-        <p class="page-intro">The central canvas is an input-only spectrum display. Click the gear icon in the footer to open its settings panel.</p>
-        <figure class="product-visual">
-          <img src="assets/img/Accent_settings.png"
-               alt="NeonSun Accent Spectrum settings panel with FFT Size, Average Time, Smoothing, Tilt, Range, Overlap, Window, and Lookahead controls"
-               width="498"
-               height="512"
-               loading="lazy">
-          <figcaption>Spectrum settings panel: FFT size, average time, smoothing, tilt, dB range, overlap, window, and lookahead.</figcaption>
+      </section>
+      <section class="split detail">
+        <div>
+          <h2 id="what-heading">Find the kick</h2>
+          <p>Move the crossover on the input spectrum, then solo the low band. Listen for the body of the kick and adjust the boundary until you hear the range you want to shape.</p>
+          <h3 id="how-heading">Separate the hit from the tail</h3>
+          <p>Raise Attack for a firmer start or lower it to soften the hit. Pull Sustain down to shorten the ring between beats. Turn Solo off to hear the change with the cymbals back in.</p>
+          <h3 id="features-heading">Compare at the same level</h3>
+          <p>Try Aggressive for more punch. Blend the dry signal back with Mix, match the level with Output (−24 to +12 dB), then toggle global bypass.</p>
+        </div>
+        <figure>
+          <img src="/assets/img/Accent_band_controls.png" width="444" height="99" loading="lazy" alt="One Accent band with separate attack and sustain curves flanking the band switches">
+          <figcaption>Solo the frequency band you want to shape. Drag Attack up to emphasize the hit or Sustain down to tighten the decay.</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- 6. Specs -->
-    <section class="section" aria-labelledby="specs-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="specs-heading">Specifications</h2>
-        </header>
-        <table class="spec-table">
-          <tbody>
-            <tr>
-              <th scope="row">Format</th>
-              <td>VST3</td>
-            </tr>
-            <tr>
-              <th scope="row">Operating system</th>
-              <!-- REPLACE: Accent OS requirements -->
-              <td>Details coming soon</td>
-            </tr>
-            <tr>
-              <th scope="row">Price</th>
-              <td>Free</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 7. Download -->
-    <section class="section section-alt" aria-labelledby="download-heading">
-      <div class="container">
-        <div class="cta-band">
-          <h2 id="download-heading">Download NeonSun Accent free</h2>
-          <p>Get the full plugin at no cost. The download opens in a new tab.</p>
-          <div class="cta-row">
-            <!-- REPLACE: final Gumroad or Ko-fi download URL -->
-            <a class="button button-primary"
-               href="https://example.com/neonsun-accent-download"
-               target="_blank"
-               rel="noopener noreferrer">
-              Download NeonSun Accent free
-            </a>
+      </section>
+      <section class="split detail">
+        <div>
+          <h2 id="settings-heading">Read a busy spectrum</h2>
+          <p>If the trace jumps too quickly to place a crossover, increase Average Time. Smoothing averages neighboring frequencies so broad peaks are easier to spot.</p>
+          <p>A larger FFT size shows finer frequency detail but responds more slowly. These settings change the input display only.</p>
+        </div>
+        <figure>
+          <img src="/assets/img/Accent_settings.png" width="498" height="512" loading="lazy" alt="Spectrum settings with FFT size 4096 and a 300 ms averaging time">
+          <figcaption>Increase Average Time to steady the trace, then try a larger FFT size to distinguish nearby peaks.</figcaption>
+        </figure>
+      </section>
+      <section class="detail">
+        <h2 id="download-heading">Download NeonSun Accent</h2>
+        <p id="specs-heading">Free · Version 1.0.0</p>
+        <div class="downloads">
+          <div>
+            <h3>Windows x64</h3>
+            <ul>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Windows-x64-Setup.exe">Setup <span>(.exe)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Windows-x64-VST3.zip">VST3 <span>(.zip)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Windows-x64-CLAP.zip">CLAP <span>(.zip)</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>macOS Universal</h3>
+            <ul>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-macOS-Universal.pkg">Installer <span>(.pkg)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-macOS-Universal-AU.zip">AU <span>(.zip)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-macOS-Universal-VST3.zip">VST3 <span>(.zip)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-macOS-Universal-CLAP.zip">CLAP <span>(.zip)</span></a></li>
+            </ul>
+            <p>Experimental support for macOS 12 or later. These packages aren’t notarized, so macOS may ask for approval. AU compatibility is unverified. For testing, use the ZIP for your format.</p>
+          </div>
+          <div>
+            <h3>Linux x64</h3>
+            <ul>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Linux-x64-All.tar.gz">All formats <span>(.tar.gz)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Linux-x64-VST3.tar.gz">VST3 <span>(.tar.gz)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Linux-x64-CLAP.tar.gz">CLAP <span>(.tar.gz)</span></a></li>
+              <li><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/download/v1.0.0/NeonSunAccentMB-Linux-x64-LV2.tar.gz">LV2 <span>(.tar.gz)</span></a></li>
+            </ul>
           </div>
         </div>
-      </div>
-    </section>
+        <p><a href="https://github.com/Piranha81/NeonSunAccentMB/releases/tag/v1.0.0">Release notes and checksums</a> · <a href="https://github.com/Piranha81/NeonSunAccentMB/releases">All versions on GitHub</a></p>
+        <a href="/meiercrossfeed.html">Explore NeonSun MeierCrossFeed →</a>
+      </section>
+    </div>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <nav class="footer-nav" aria-label="Footer">
-        <div>
-          <p class="footer-heading">Products</p>
-          <ul>
-            <li><a href="accent.html">NeonSun Accent</a></li>
-            <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="footer-heading">Site</p>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
+  <footer>
+    <div class="wrap bar">
+      <small>© 2026 NeonSun. All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
-      <p class="footer-meta">© 2026 NeonSun. All rights reserved.</p>
     </div>
   </footer>
 </body>

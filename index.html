@@ -4,160 +4,127 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NeonSun — Free audio plugins for mixing and mastering</title>
-  <meta name="description" content="NeonSun makes free audio plugins: NeonSun Accent, a multiband transient shaper, and NeonSun MeierCrossFeed, stereo crossfeed for headphone mixing.">
+  <meta name="description" content="NeonSun makes free audio plugins: NeonSun MeierCrossFeed for headphone mixing and NeonSun Accent for multiband transient shaping.">
   <!-- REPLACE: canonical URL once the production domain is known -->
-  <!-- <link rel="canonical" href="https://example.com/"> -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="NeonSun — Free audio plugins for mixing and mastering">
-  <meta property="og:description" content="Free NeonSun plugins: NeonSun Accent, multiband transient shaper, and NeonSun MeierCrossFeed, stereo crossfeed for headphone mixing.">
+  <meta property="og:description" content="Free NeonSun plugins: NeonSun MeierCrossFeed for headphone mixing and NeonSun Accent for multiband transient shaping.">
   <!-- REPLACE: og:url once the production domain is known -->
-  <link rel="icon" href="assets/img/neonsun-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="/assets/img/neonsun-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script defer src="/assets/js/main.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="NeonSun Audio — home">
-        <img src="assets/img/neonsun-logo.svg" alt="" width="37" height="37">
-        <span class="brand-name"><span class="brand-neon"><b>NEON</b></span><span class="brand-sun">SUN</span><sub class="brand-sub">Audio</sub></span>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/index.html" aria-label="NeonSun home">
+        <img src="/assets/img/neonsun-logo.svg" width="39" height="39" alt="">
+        <span><b>NEON</b>SUN</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="accent.html">NeonSun Accent</a></li>
-          <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <nav aria-label="Primary">
+        <a href="/index.html" aria-current="page">Home</a>
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <!-- 1. Hero -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-bg" aria-hidden="true">
-        <img src="assets/img/home_banner.png"
-             alt=""
-             width="2172"
-             height="724">
+    <section class="hero" id="products" aria-labelledby="hero-heading">
+      <!-- Keep incoming links to the former home sections working. -->
+      <div class="anchors" aria-hidden="true">
+        <span id="products-heading"></span>
+        <span id="why-heading"></span>
+        <span id="free-heading"></span>
+        <span id="cta-heading"></span>
       </div>
-      <div class="container hero-inner">
-        <h1 id="hero-heading">Focused audio tools for mixing and mastering</h1>
-        <p class="lead">NeonSun makes free, single-purpose plugins: NeonSun Accent, a multiband transient shaper, and NeonSun MeierCrossFeed, stereo crossfeed for natural headphone listening.</p>
-        <div class="cta-row">
-          <a class="button button-primary" href="#products">Explore the plugins</a>
-          <a class="button button-secondary" href="about.html">About NeonSun</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Products -->
-    <section class="section" id="products" aria-labelledby="products-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="products-heading">Products</h2>
-        </header>
-        <div class="grid grid-2">
-          <a class="card product-card" href="accent.html">
-            <div class="product-preview">
-              <img src="assets/img/Accent_main.png"
-                   alt="NeonSun Accent interface preview showing colored frequency-band curves"
-                   width="997"
-                   height="615"
-                   loading="lazy">
-            </div>
-            <h3>NeonSun Accent</h3>
-            <p class="card-benefit">Shape the attack and sustain of every frequency band.</p>
-            <p class="card-description">NeonSun Accent is a multiband transient shaper with direct Attack and Sustain controls. Split the signal into up to four bands, shape each region independently, then blend with Mix and match level with Output.</p>
-          </a>
-          <a class="card product-card" href="meiercrossfeed.html">
-            <div class="product-preview">
-              <img src="assets/img/Meier_main.png"
-                   alt="NeonSun MeierCrossFeed interface preview showing the large Depth knob"
-                   width="276"
-                   height="337"
-                   loading="lazy">
-            </div>
-            <h3>NeonSun MeierCrossFeed</h3>
-            <p class="card-benefit">Speaker-like listening on headphones, without artifacts.</p>
-            <p class="card-description">NeonSun MeierCrossFeed applies Meier’s natural crossfeed to your headphone mix. Off-center content gains gentle crosstalk cues while centered mono passes through unaltered—no comb filtering, no room simulation, no adaptation period.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Why NeonSun -->
-    <section class="section section-alt" aria-labelledby="why-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="why-heading">Why NeonSun</h2>
-          <p>What both plugins have in common.</p>
-        </header>
-        <div class="grid grid-3">
-          <article class="card">
-            <h3>Single-purpose tools</h3>
-            <p>Each plugin does one job with direct controls—no deep menus, no nested pages of settings between you and the sound.</p>
-          </article>
-          <article class="card">
-            <h3>Transparent design goals</h3>
-            <p>Accent keeps Attack and Sustain on the surface. MeierCrossFeed leaves centered mono content unaltered so the effect stays subtle by design.</p>
-          </article>
-          <article class="card">
-            <h3>Free to download</h3>
-            <p>Both NeonSun Accent and NeonSun MeierCrossFeed are currently free. Try them on your next session without a trial timer.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Free plugins -->
-    <section class="section" aria-labelledby="free-heading">
-      <div class="container">
-        <div class="cta-band">
-          <p><span class="badge">Currently free</span></p>
-          <h2 id="free-heading">Both plugins are free</h2>
-          <p>NeonSun Accent and NeonSun MeierCrossFeed are both currently free to download. No paid tiers, no feature locks—just the full plugins.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Final CTA -->
-    <section class="section section-alt" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-band">
-          <h2 id="cta-heading">Start with the plugin you need</h2>
-          <p>Transient shaping for drums and buses, or natural crossfeed for headphone monitoring—pick your workflow.</p>
-          <div class="cta-row">
-            <a class="button button-primary" href="accent.html">Explore NeonSun Accent</a>
-            <a class="button button-secondary" href="meiercrossfeed.html">Explore NeonSun MeierCrossFeed</a>
+      <div class="wrap">
+        <h1 class="label" id="hero-heading">Free audio plugins</h1>
+        <div class="controls" hidden>
+          <div class="switch" role="group" aria-label="Featured plugin">
+            <button aria-pressed="true" aria-controls="meier">MeierCrossFeed</button>
+            <button aria-pressed="false" aria-controls="accent">Accent</button>
           </div>
         </div>
+        <svg class="mesh" aria-hidden="true" viewBox="0 0 1080 600" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="gold">
+              <stop stop-color="#976022"/>
+              <stop offset=".22" stop-color="#ffe4a3"/>
+              <stop offset=".48" stop-color="#b98031"/>
+              <stop offset=".72" stop-color="#ffe6aa"/>
+              <stop offset="1" stop-color="#b57826"/>
+            </linearGradient>
+          </defs>
+          <!-- Parallel curves define the resting frame even without script. -->
+          <path d="M0 365 C155 450 162 -75 312 160 S550 716 777 302 S974 103 1080 244"/>
+          <path d="M0 360 C155 442 162 -66 312 164 S550 719 777 305 S974 109 1080 245"/>
+          <path d="M0 354 C155 434 162 -58 312 168 S550 721 777 308 S974 116 1080 246"/>
+          <path d="M0 349 C155 426 162 -49 312 172 S550 724 777 310 S974 122 1080 246"/>
+          <path d="M0 343 C155 418 162 -41 312 176 S550 727 777 313 S974 129 1080 247"/>
+          <path d="M0 338 C155 410 162 -32 312 180 S550 729 777 316 S974 135 1080 248"/>
+          <path d="M0 332 C155 402 162 -23 312 184 S550 732 777 319 S974 141 1080 249"/>
+          <path d="M0 327 C155 394 162 -15 312 188 S550 735 777 322 S974 148 1080 250"/>
+          <path d="M0 322 C155 386 162 -6 312 192 S550 737 777 325 S974 154 1080 251"/>
+          <path d="M0 316 C155 378 162 2 312 196 S550 740 777 328 S974 160 1080 252"/>
+          <path d="M0 311 C155 369 162 11 312 200 S550 742 777 330 S974 167 1080 252"/>
+          <path d="M0 305 C155 361 162 20 312 204 S550 745 777 333 S974 173 1080 253"/>
+          <path d="M0 300 C155 353 162 28 312 208 S550 748 777 336 S974 180 1080 254"/>
+          <path d="M0 295 C155 345 162 37 312 212 S550 750 777 339 S974 186 1080 255"/>
+          <path d="M0 289 C155 337 162 46 312 216 S550 753 777 342 S974 192 1080 256"/>
+          <path d="M0 284 C155 329 162 54 312 220 S550 756 777 344 S974 199 1080 256"/>
+          <path d="M0 278 C155 321 162 63 312 224 S550 758 777 347 S974 205 1080 257"/>
+          <path d="M0 273 C155 313 162 71 312 228 S550 761 777 350 S974 212 1080 258"/>
+          <path d="M0 268 C155 305 162 80 312 232 S550 764 777 353 S974 218 1080 259"/>
+          <path d="M0 262 C155 297 162 89 312 237 S550 766 777 356 S974 224 1080 260"/>
+          <path d="M0 257 C155 289 162 97 312 241 S550 769 777 359 S974 231 1080 261"/>
+          <path d="M0 251 C155 281 162 106 312 245 S550 772 777 362 S974 237 1080 262"/>
+          <path d="M0 246 C155 273 162 114 312 249 S550 774 777 364 S974 244 1080 262"/>
+          <path d="M0 240 C155 265 162 123 312 253 S550 777 777 367 S974 250 1080 263"/>
+          <path d="M0 235 C155 257 162 132 312 257 S550 780 777 370 S974 256 1080 264"/>
+          <path d="M0 230 C155 249 162 140 312 261 S550 782 777 373 S974 263 1080 265"/>
+          <path d="M0 224 C155 241 162 149 312 265 S550 785 777 376 S974 269 1080 266"/>
+          <path d="M0 219 C155 232 162 158 312 269 S550 788 777 378 S974 276 1080 266"/>
+          <path d="M0 213 C155 224 162 166 312 273 S550 790 777 381 S974 282 1080 267"/>
+          <path d="M0 208 C155 216 162 175 312 277 S550 793 777 384 S974 288 1080 268"/>
+          <path d="M0 202 C155 208 162 183 312 281 S550 796 777 387 S974 295 1080 269"/>
+          <path d="M0 197 C155 200 162 192 312 285 S550 798 777 390 S974 301 1080 270"/>
+          <path d="M0 192 C155 192 162 201 312 289 S550 801 777 393 S974 307 1080 271"/>
+          <path d="M0 186 C155 184 162 209 312 293 S550 803 777 396 S974 314 1080 272"/>
+          <path d="M0 181 C155 176 162 218 312 297 S550 806 777 398 S974 320 1080 272"/>
+          <path d="M0 175 C155 168 162 226 312 301 S550 809 777 401 S974 327 1080 273"/>
+          <path d="M0 170 C155 160 162 235 312 305 S550 811 777 404 S974 333 1080 274"/>
+        </svg>
+        <article class="split" id="meier">
+          <div>
+            <h2>MeierCrossFeed</h2>
+            <strong>Stereo crossfeed for headphones</strong>
+            <p>Check hard-panned guitars against a centered vocal. Crossfeed blends the sides while leaving mono intact.</p>
+            <a class="button" href="/meiercrossfeed.html">Explore MeierCrossFeed</a>
+          </div>
+          <img fetchpriority="high" src="/assets/img/Meier_main.png" width="276" height="337" alt="MeierCrossFeed showing the central Depth dial and Advanced toggle">
+        </article>
+        <article class="split" id="accent">
+          <div>
+            <h2>Accent</h2>
+            <strong>Multiband transient shaper</strong>
+            <p>Bring out the snare without sharpening the cymbals. Shape attack and sustain in up to four bands.</p>
+            <a class="button" href="/accent.html">Explore Accent</a>
+          </div>
+          <img src="/assets/img/Accent_main.png" width="997" height="615" alt="Accent with four colored frequency bands and separate attack and sustain curves">
+        </article>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <nav class="footer-nav" aria-label="Footer">
-        <div>
-          <p class="footer-heading">Products</p>
-          <ul>
-            <li><a href="accent.html">NeonSun Accent</a></li>
-            <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="footer-heading">Site</p>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
+  <footer>
+    <div class="wrap bar">
+      <small>© 2026 NeonSun. All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
-      <p class="footer-meta">© 2026 NeonSun. All rights reserved.</p>
     </div>
   </footer>
 </body>

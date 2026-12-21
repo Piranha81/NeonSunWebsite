@@ -6,68 +6,45 @@
   <title>Page not found — NeonSun</title>
   <meta name="description" content="The page you requested does not exist on the NeonSun website.">
   <!-- REPLACE: canonical URL once the production domain is known -->
-  <!-- <link rel="canonical" href="https://example.com/404.html"> -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Page not found — NeonSun">
   <meta property="og:description" content="The page you requested does not exist on the NeonSun website.">
   <!-- REPLACE: og:url once the production domain is known -->
-  <link rel="icon" href="assets/img/neonsun-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="/assets/img/neonsun-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="NeonSun Audio — home">
-        <img src="assets/img/neonsun-logo.svg" alt="" width="37" height="37">
-        <span class="brand-name"><span class="brand-neon">NEON</span><span class="brand-sun">SUN</span><sub class="brand-sub">Audio</sub></span>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/index.html" aria-label="NeonSun home">
+        <img src="/assets/img/neonsun-logo.svg" width="39" height="39" alt="">
+        <span><b>NEON</b>SUN</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="accent.html">NeonSun Accent</a></li>
-          <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <nav aria-label="Primary">
+        <a href="/index.html">Home</a>
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <section class="not-found" aria-labelledby="notfound-heading">
-      <div class="container">
-        <h1 id="notfound-heading">Page not found</h1>
-        <p class="page-intro" style="margin-inline: auto;">The page you requested does not exist on the NeonSun website.</p>
-        <div class="cta-row">
-          <a class="button button-primary" href="index.html">Go to Home</a>
-          <a class="button button-secondary" href="accent.html">NeonSun Accent</a>
-          <a class="button button-secondary" href="meiercrossfeed.html">NeonSun MeierCrossFeed</a>
-        </div>
-      </div>
-    </section>
+    <div class="wrap prose">
+      <span class="label">Error 404</span>
+      <h1 id="notfound-heading">Page not found</h1>
+      <p>Try the <a href="/meiercrossfeed.html">MeierCrossFeed</a> or <a href="/accent.html">Accent</a> product page.</p>
+      <a class="button" href="/index.html">Back to home</a>
+    </div>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <nav class="footer-nav" aria-label="Footer">
-        <div>
-          <p class="footer-heading">Products</p>
-          <ul>
-            <li><a href="accent.html">NeonSun Accent</a></li>
-            <li><a href="meiercrossfeed.html">NeonSun MeierCrossFeed</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="footer-heading">Site</p>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
+  <footer>
+    <div class="wrap bar">
+      <small>© 2026 NeonSun. All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="/meiercrossfeed.html">MeierCrossFeed</a>
+        <a href="/accent.html">Accent</a>
+        <a href="/about.html">About</a>
       </nav>
-      <p class="footer-meta">© 2026 NeonSun. All rights reserved.</p>
     </div>
   </footer>
 </body>
